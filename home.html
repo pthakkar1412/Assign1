@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snaeland Travel</title>
+  <style>
+    /* ===== Global Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+    }
+    h1, h2, h3 { margin-bottom: 0.5em; }
+    section { padding: 4rem 10%; background: #fff; margin-bottom: 2rem; }
+    img { width: 100%; border-radius: 12px; }
+
+    /* ===== Navbar (Updated to WanderWorld style) ===== */
+    .navbar {
+      background: linear-gradient(90deg, #0f96b0, #0f96b0);
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+    .navbar a:hover {
+      color: #ffcc00;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      position: relative;
+      background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") center/cover no-repeat;
+      height: 80vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero-content {
+      max-width: 700px;
+      margin: auto;
+    }
+    .btn {
+      display: inline-block;
+      background: #2b7a78;
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      margin-top: 1rem;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #205e5c; }
+
+    /* ===== Intro ===== */
+    .intro { text-align: center; }
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .stats div { text-align: center; }
+    .stats h2 { color: #2b7a78; }
+
+    /* ===== Destinations ===== */
+    .destinations .dest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .dest h3 { margin-top: 0.5rem; }
+    .dest.big { grid-column: span 3; }
+
+    /* ===== Gallery ===== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    /* ===== Highlight ===== */
+    .highlight-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+    .highlight-content div { flex: 1; }
+
+    /* ===== Packages ===== */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .pack h3 { margin-top: 0.5rem; }
+
+    /* ===== Footer ===== */
+    .footer {
+      background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 5rem 10%;
+    }
+    .footer p { margin-top: 1rem; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px) {
+      .destinations .dest-grid,
+      .packages-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .destinations .dest-grid,
+      .packages-grid,
+      .gallery-grid { grid-template-columns: 1fr; }
+      .highlight-content { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Hero Section ===== -->
+   <!-- ===== Navbar ===== -->
+  <div class="navbar">
+    <a href="aboutus.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Weaving Your Dreams into Unforgettable Adventures</h1>
+      <p>Explore Iceland’s rugged beauty and vibrant culture.</p>
+      <a href="#" class="btn">Start Your Journey</a>
+    </div>
+  </header>
+
+  <!-- ===== Intro Section ===== -->
+  <section class="intro">
+    <p>It all began with a single journey—a trip to the land of fire and ice that sparked a profound love for Iceland...</p>
+    <div class="stats">
+      <div><h2>95%</h2><p>Happy Travelers</p></div>
+      <div><h2>72+</h2><p>Destinations</p></div>
+      <div><h2>250+</h2><p>Adventures</p></div>
+    </div>
+  </section>
+
+  <!-- ===== Destinations ===== -->
+  <section class="destinations">
+    <h2>A unique blend of adventure, culture, and natural wonders</h2>
+    <div class="dest-grid"><h3></h3></div>
+      <div class="dest"><img src="img1.jpg" width="500" height="600">
+      <div class="dest big"><img src="img2.jpg" width="500" height="600"><h3>Venice</h3></div>
+      <div class="dest"><img src="img3.jpg" width="500" height="1000"><h3>Reynisfjara Black Sand Beach</h3></div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section class="gallery">
+    <h2>A visual journey through the lens</h2>
+    <div class="gallery-grid">
+      <img src="img4.jpg" width="200" height="300"alt="">
+      <img src="img5.jpg" width="200" height="300"alt="">
+    </div>
+  </section>
+
+  <!-- ===== Highlight ===== -->
+  <section class="highlight">
+    <div class="highlight-content">
+      <img src="img6.jpg" width="200" height="300" alt="">
+      <div>
+        <h2>Santa Irina</h2>
+        <p>Secure spot for an unforgettable journey through Iceland’s beauty and unique charms.</p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Packages ===== -->
+  <section class="packages">
+    <h2>Choose our range of destinations</h2>
+    <div class="packages-grid">
+      <div class="pack"><img src="img7.jpg" width="200" height="300"alt=""><h3>Nusa Penida,Bali</h3></div>
+      <div class="pack"><img src="img8.jpg" width="200" height="300" alt=""><h3>Namibia</h3></div>
+      <div class="pack"><img src="img9.jpg" width="200" height="300" alt=""><h3>Glacier Expedition</h3></div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <h2>Find the perfect trip for you and discover extraordinary adventures with us!</h2>
+    <a href="#" class="btn">Discover Now</a>
+    <p>© 2025 Snaeland Travel. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

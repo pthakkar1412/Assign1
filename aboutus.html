@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - GlobeTrek Travel</title>
+  <style>
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+      color: #2b2b2b;
+      line-height: 1.7;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background: #00695c;
+      padding: 15px 0;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+    .navbar a:hover {
+      background: #004d40;
+      color: #ffeb3b;
+      transform: scale(1.05);
+    }
+
+    /* ===== Page Title ===== */
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin: 40px 0 30px;
+      color: #004d40;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Section Styling ===== */
+    section {
+      background: #ffffffcc;
+      backdrop-filter: blur(6px);
+      margin: 25px auto;
+      padding: 35px 10%;
+      border-left: 6px solid #00695c;
+      border-radius: 12px;
+      max-width: 1000px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #00796b;
+      margin-bottom: 18px;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      text-align: center;
+      color: #424242;
+    }
+
+    /* ===== Horizontal Contact Section ===== */
+    .contact-section {
+      display: flex;
+      gap: 30px;
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .contact-box {
+      flex: 1 1 400px;
+      background: #ffffffdd;
+      border-radius: 15px;
+      padding: 35px 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .contact-box:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+    .contact-box h2 {
+      text-align: center;
+      color: #00695c;
+      margin-bottom: 22px;
+      font-size: 1.8rem;
+    }
+    .contact-box p {
+      text-align: center;
+      margin: 10px 0;
+      color: #2b2b2b;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 600;
+      color: #00695c;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 10px;
+      border: 1px solid #b2dfdb;
+      margin-bottom: 15px;
+      font-size: 15px;
+      transition: 0.3s;
+      background: #e0f2f1;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #004d40;
+      background: #ffffff;
+      outline: none;
+      box-shadow: 0 0 8px rgba(0,150,136,0.3);
+    }
+    .contact-form textarea {
+      resize: none;
+      height: 120px;
+    }
+    .contact-form button {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 10px;
+      background: #00796b;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: #004d40;
+      transform: scale(1.03);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #7eada5;
+      color: #e0f7fa;
+      text-align: center;
+      padding: 18px;
+      margin-top: 50px;
+      font-size: 0.95rem;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 900px) {
+      .contact-section {
+        flex-direction: column;
+        padding: 10px;
+      }
+    }
+    @media(max-width: 768px){
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.6rem; }
+      section { padding: 25px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="home.html">Home</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- Title -->
+  <h1>About GlobeTrek Travel 🌍</h1>
+
+  <!-- Sections -->
+  <section>
+    <h2>Who We Are ✈️</h2>
+    <p><strong>GlobeTrek Travel</strong> creates unique travel experiences blending adventure, culture, and relaxation for every explorer.</p>
+  </section>
+
+  <section>
+    <h2>Our Mission 🚀</h2>
+    <p>Inspiring travelers to discover new places, meet new people, and embrace adventure safely and sustainably.</p>
+  </section>
+
+  <section>
+    <h2>Our Vision 🌏</h2>
+    <p>We aim to build a world where travel fosters understanding, connection, and respect for nature and culture.</p>
+  </section>
+
+  <section>
+    <h2>Why Travel With Us 💡</h2>
+    <p>✔ Expertly curated destinations</p>
+    <p>✔ Friendly guides and 24/7 support</p>
+    <p>✔ Eco-friendly travel practices</p>
+    <p>✔ Memorable, safe, and seamless journeys</p>
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 GlobeTrek Travel | Explore the World with Us </p>
+  </footer>
+
+</body>
+</html>
